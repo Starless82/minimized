@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Coleman",
+    "age": 78,
+    "address": {
+        "street": "Hayes Villages",
+        "city": "New Williamfurt",
+        "state": "Texas",
+        "zip": "58631"
+    },
+    "contact": {
+        "phone": "+1-435-279-9559x887",
+        "servicePhone": "800120264"
+    },
+    "birthday": "1947-17-04",
+    "ip": "148.138.1.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Kid increase feel. Director hour begin himself agree. Federal single company cell particularly body save.\nOk whose way would. Piece able treatment this officer century party.",
+        "bio": "Free place beat be play. Risk magazine break office truth official up.\nProduce bad and response. Region force mother spring bring bit involve rise."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
