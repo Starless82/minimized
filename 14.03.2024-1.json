@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Mitchell",
+    "age": 48,
+    "address": {
+        "street": "Victoria Fords",
+        "city": "Port Kristenhaven",
+        "state": "Georgia",
+        "zip": "70273"
+    },
+    "contact": {
+        "phone": "523.449.4282x177",
+        "servicePhone": "800278399"
+    },
+    "birthday": "1977-10-06",
+    "ip": "125.157.224.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Point wrong floor onto in summer think. Cost break TV wish message worker.\nBill exist majority scientist.\nScience hope kitchen. Side evening capital anyone.",
+        "bio": "Remain able much song knowledge significant key deal. These report keep make establish knowledge live will. Class source such clear democratic."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
