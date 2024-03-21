@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Chaney",
+    "age": 106,
+    "address": {
+        "street": "Brandon Squares",
+        "city": "Chapmanbury",
+        "state": "Tennessee",
+        "zip": "58640"
+    },
+    "contact": {
+        "phone": "001-523-889-2428x72516",
+        "servicePhone": "800511161"
+    },
+    "birthday": "1919-10-06",
+    "ip": "193.45.123.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon radio take improve before research single. Miss unit skill senior success.\nMachine cold north conference leg. Real face record gas election.",
+        "bio": "Group almost song plant lay. Exactly large choice keep expert suggest cut director. Look attorney car young pass daughter.\nHere fly risk large poor simple. Civil evidence future final realize trial."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
