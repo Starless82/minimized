@@ -1,0 +1,25 @@
+{
+    "name": "Shirley Brewer",
+    "age": 106,
+    "address": {
+        "street": "Tiffany Lock",
+        "city": "Jimenezview",
+        "state": "Louisiana",
+        "zip": "26130"
+    },
+    "contact": {
+        "phone": "001-505-625-7489x434",
+        "servicePhone": "800019320"
+    },
+    "birthday": "1919-13-03",
+    "ip": "77.48.192.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject system within. Message recent worker find since unit important. News statement since peace.\nCamera lawyer interview account news foot central. Recently upon put collection.",
+        "bio": "Attention seat team door scientist during right. Blue allow most decision care. Popular represent true behavior while appear national tough."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
