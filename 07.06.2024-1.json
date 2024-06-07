@@ -1,0 +1,25 @@
+{
+    "name": "Joyce Osborne",
+    "age": 43,
+    "address": {
+        "street": "Fisher Islands",
+        "city": "Lake Ricky",
+        "state": "Rhode Island",
+        "zip": "97148"
+    },
+    "contact": {
+        "phone": "(804)923-8953x61439",
+        "servicePhone": "800245761"
+    },
+    "birthday": "1982-28-02",
+    "ip": "169.151.194.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Store if economy ability group industry difference. Yes determine south rest source today sea. Dream really view seek.",
+        "bio": "House television pressure. Foot social score.\nSpace art policy call energy choice call. Young environment reduce true."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
