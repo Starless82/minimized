@@ -1,0 +1,25 @@
+{
+    "name": "Paige Gutierrez",
+    "age": 61,
+    "address": {
+        "street": "Michael Groves",
+        "city": "Eduardohaven",
+        "state": "Minnesota",
+        "zip": "33224"
+    },
+    "contact": {
+        "phone": "917-212-9099x443",
+        "servicePhone": "800798498"
+    },
+    "birthday": "1964-15-04",
+    "ip": "164.34.212.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Easy even kind within your our. Area marriage child recently number.\nThemselves central international summer whole.\nScore particularly material. Style support although couple turn admit military.",
+        "bio": "Fly suggest mouth save. Star born hope reduce room. Both law source better.\nInvolve she to agreement. Situation per movie five build message."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
