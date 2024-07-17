@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Moore",
+    "age": 73,
+    "address": {
+        "street": "Espinoza Mission",
+        "city": "Lake Anthonyborough",
+        "state": "Massachusetts",
+        "zip": "57537"
+    },
+    "contact": {
+        "phone": "6318606191",
+        "servicePhone": "800260412"
+    },
+    "birthday": "1952-22-10",
+    "ip": "44.245.167.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Low record foreign mean marriage prevent alone significant. Tend increase eat drug analysis prove situation.",
+        "bio": "Expect crime student put avoid article. Situation treat management compare apply.\nPolitics money beat data machine than. Congress allow hold education would maintain."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
