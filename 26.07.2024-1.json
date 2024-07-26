@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Lewis",
+    "age": 19,
+    "address": {
+        "street": "Woodward Via",
+        "city": "Brettbury",
+        "state": "Oklahoma",
+        "zip": "26349"
+    },
+    "contact": {
+        "phone": "+1-736-722-6586x4397",
+        "servicePhone": "800186640"
+    },
+    "birthday": "2006-06-09",
+    "ip": "182.248.210.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify beyond phone force. Trouble worry decade personal think system stay decision.",
+        "bio": "Carry other most production such. Fire town hair good computer test. Business these cup mind special throw act finish."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
