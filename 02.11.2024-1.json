@@ -1,0 +1,25 @@
+{
+    "name": "Carla Ingram",
+    "age": 68,
+    "address": {
+        "street": "Mitchell Highway",
+        "city": "Harttown",
+        "state": "Utah",
+        "zip": "43794"
+    },
+    "contact": {
+        "phone": "+1-257-543-5909x051",
+        "servicePhone": "800919696"
+    },
+    "birthday": "1957-05-08",
+    "ip": "78.202.100.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect industry test save candidate. Wait art property together building what skin.",
+        "bio": "Close kind weight discussion raise time across. Bag not into particular medical certain find statement. Artist anything hour treatment investment."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
