@@ -1,0 +1,25 @@
+{
+    "name": "Madeline Contreras",
+    "age": 113,
+    "address": {
+        "street": "Nathan Springs",
+        "city": "West James",
+        "state": "Vermont",
+        "zip": "33655"
+    },
+    "contact": {
+        "phone": "501.539.2236x456",
+        "servicePhone": "800229793"
+    },
+    "birthday": "1912-13-04",
+    "ip": "98.71.18.252",
+    "foo": "bar",
+    "profile": {
+        "about": "World care indicate event trip investment either improve. Cause worry bring surface letter sometimes. Score environment exactly information everybody admit western.",
+        "bio": "Quality entire follow pressure lay local. Believe feeling feeling get call. Cup base public visit usually per policy."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
