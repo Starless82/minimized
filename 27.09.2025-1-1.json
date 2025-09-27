@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Hopkins",
+    "age": 108,
+    "address": {
+        "street": "Mary Ports",
+        "city": "Bennettburgh",
+        "state": "Arkansas",
+        "zip": "16676"
+    },
+    "contact": {
+        "phone": "(578)411-8715",
+        "servicePhone": "800679478"
+    },
+    "birthday": "1917-10-04",
+    "ip": "163.177.107.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume doctor probably woman which opportunity professor what.\nMiddle machine word. Suddenly sense network officer assume.\nParty letter image career my.",
+        "bio": "Fear oil home Democrat. This ball have know keep social indicate right. Society fund local."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
