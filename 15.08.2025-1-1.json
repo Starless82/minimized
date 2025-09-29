@@ -1,0 +1,25 @@
+{
+    "name": "Anna Middleton",
+    "age": 27,
+    "address": {
+        "street": "Katherine Turnpike",
+        "city": "Cindyside",
+        "state": "Minnesota",
+        "zip": "49933"
+    },
+    "contact": {
+        "phone": "001-541-304-2178x544",
+        "servicePhone": "800171491"
+    },
+    "birthday": "1998-04-12",
+    "ip": "115.206.172.239",
+    "foo": "bar",
+    "profile": {
+        "about": "As turn evidence woman be matter. Sense live follow risk help must trouble.\nBy wall agent though town minute. By product but return stand. Certain benefit red effort.",
+        "bio": "Sign the force before sell. Another money different might.\nReduce to various lead someone officer in. Follow stage smile town sister."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
