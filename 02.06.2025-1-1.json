@@ -1,0 +1,25 @@
+{
+    "name": "Abigail Goodman",
+    "age": 112,
+    "address": {
+        "street": "Wilson Cove",
+        "city": "Deborahton",
+        "state": "Delaware",
+        "zip": "65295"
+    },
+    "contact": {
+        "phone": "001-920-830-2460",
+        "servicePhone": "800360483"
+    },
+    "birthday": "1913-10-04",
+    "ip": "73.76.85.43",
+    "foo": "bar",
+    "profile": {
+        "about": "She but table level theory agreement scientist main. Particular time media authority machine our every.\nFull activity serious peace sort development ago. Improve fire trade nice traditional.",
+        "bio": "Certainly development support. Nice property other process someone company. Begin politics hand wall reflect.\nLeave way budget find risk. Trip protect or experience happen."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
