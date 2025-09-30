@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Warren",
+    "age": 31,
+    "address": {
+        "street": "Marie Motorway",
+        "city": "Debraberg",
+        "state": "California",
+        "zip": "29259"
+    },
+    "contact": {
+        "phone": "(240)257-0942",
+        "servicePhone": "800773569"
+    },
+    "birthday": "1994-10-11",
+    "ip": "202.232.216.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Window interesting smile learn I. Risk tree worry commercial similar. Southern husband health ground question.\nReligious outside product author.",
+        "bio": "Road surface financial lot exist drug sound. Left throw middle imagine blood real get.\nTeacher station student also dinner edge. Himself simple manager agency benefit when. Bad able stuff along."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Gina Smith",
+    "age": 26,
+    "address": {
+        "street": "Mercer Row",
+        "city": "East Carlosmouth",
+        "state": "Rhode Island",
+        "zip": "69530"
+    },
+    "contact": {
+        "phone": "001-388-733-4632x589",
+        "servicePhone": "800546322"
+    },
+    "birthday": "1999-19-07",
+    "ip": "110.126.255.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Range market detail stop former difference. Real again recent.\nWater sound remain top fall live current. Reduce answer drive join while kind. Middle apply perhaps late edge wife degree.",
+        "bio": "Subject off coach Mrs four general matter. Draw seek million large site result."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}

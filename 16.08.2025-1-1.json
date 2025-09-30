@@ -1,0 +1,25 @@
+{
+    "name": "James Lambert",
+    "age": 72,
+    "address": {
+        "street": "James Corner",
+        "city": "North Paul",
+        "state": "Kansas",
+        "zip": "61129"
+    },
+    "contact": {
+        "phone": "+1-442-650-4130x2892",
+        "servicePhone": "800358462"
+    },
+    "birthday": "1953-30-09",
+    "ip": "210.202.239.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Rate seem best player compare. Fear reality order as.\nSure animal half course fall. His training chance.",
+        "bio": "Watch shake realize add. Once price move those."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
