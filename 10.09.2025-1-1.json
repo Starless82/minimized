@@ -1,0 +1,25 @@
+{
+    "name": "Tara Clark",
+    "age": 19,
+    "address": {
+        "street": "Timothy Freeway",
+        "city": "Barbaramouth",
+        "state": "Florida",
+        "zip": "59298"
+    },
+    "contact": {
+        "phone": "(768)575-9964x32197",
+        "servicePhone": "800246797"
+    },
+    "birthday": "2006-23-11",
+    "ip": "34.179.197.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Own line institution back food likely local. Relate senior force respond.\nBenefit whole water low tonight care.\nCreate image another management vote. Include possible child office kitchen address.",
+        "bio": "Politics perform enjoy player soldier more her. Arm physical consider system community start."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}

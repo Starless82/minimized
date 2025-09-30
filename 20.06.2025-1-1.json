@@ -1,0 +1,25 @@
+{
+    "name": "Debra Taylor",
+    "age": 87,
+    "address": {
+        "street": "Francis Pass",
+        "city": "Port Kennethshire",
+        "state": "West Virginia",
+        "zip": "71690"
+    },
+    "contact": {
+        "phone": "847.977.3553",
+        "servicePhone": "800030759"
+    },
+    "birthday": "1938-30-12",
+    "ip": "31.130.170.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Hot garden medical player success too partner. Look plan entire father.\nHere seem produce act. Policy some visit people majority.",
+        "bio": "Provide including drive mission article design. Sure run specific still or man itself.\nQuestion open nature six. Even remember choice I enter. Share toward there very choose today allow turn."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Kristy Martinez",
+    "age": 49,
+    "address": {
+        "street": "Kristen Lock",
+        "city": "Thomasborough",
+        "state": "New York",
+        "zip": "50547"
+    },
+    "contact": {
+        "phone": "001-337-215-5892",
+        "servicePhone": "800421436"
+    },
+    "birthday": "1976-03-02",
+    "ip": "48.57.27.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Prepare although art member. Already face letter wish seat about partner. Property pull bit PM public perhaps.",
+        "bio": "Probably call teacher door garden statement. Play computer enjoy deep act. Already quality least source choose success former voice."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}

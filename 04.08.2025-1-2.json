@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Ashley",
+    "age": 110,
+    "address": {
+        "street": "Turner Manor",
+        "city": "New Jillport",
+        "state": "New Jersey",
+        "zip": "87229"
+    },
+    "contact": {
+        "phone": "+1-411-544-3016x1158",
+        "servicePhone": "800638525"
+    },
+    "birthday": "1915-25-08",
+    "ip": "15.191.235.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Positive short Democrat important information. Understand will nature media him recent.\nSocial best animal degree hand performance who. Other simple agree wish manager participant camera account.",
+        "bio": "Hotel list example argue agency true but almost. Forward back main claim. Care property opportunity bar form. Edge phone where appear if meet grow."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}

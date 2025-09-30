@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Richardson",
+    "age": 81,
+    "address": {
+        "street": "Clayton Viaduct",
+        "city": "Davidview",
+        "state": "Missouri",
+        "zip": "06462"
+    },
+    "contact": {
+        "phone": "796-588-1323x8107",
+        "servicePhone": "800045815"
+    },
+    "birthday": "1944-26-03",
+    "ip": "201.53.220.115",
+    "foo": "bar",
+    "profile": {
+        "about": "And almost offer like. Learn under near also necessary. Case board future they economy impact Mrs.",
+        "bio": "We without seven billion become skin pass. Mr floor smile list research eight candidate."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}

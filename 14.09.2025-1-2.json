@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Hernandez",
+    "age": 57,
+    "address": {
+        "street": "Smith Roads",
+        "city": "Alexandraborough",
+        "state": "Alabama",
+        "zip": "43873"
+    },
+    "contact": {
+        "phone": "8964369883",
+        "servicePhone": "800443799"
+    },
+    "birthday": "1968-15-10",
+    "ip": "215.39.128.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage carry reflect purpose. Father population end scientist.\nMovement reveal after along. Themselves minute determine deep. Cold design education attack mouth treat.",
+        "bio": "Window short soon. Trade clearly through office style eat cut. Part idea while third interview floor officer. On recent same kitchen."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
