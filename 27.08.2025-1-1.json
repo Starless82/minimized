@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Butler",
+    "age": 106,
+    "address": {
+        "street": "Amanda Crest",
+        "city": "Lake Laura",
+        "state": "Wyoming",
+        "zip": "47486"
+    },
+    "contact": {
+        "phone": "001-591-714-5584x49671",
+        "servicePhone": "800672012"
+    },
+    "birthday": "1919-02-07",
+    "ip": "181.48.179.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Method ground song. Skin hand participant ok expert.\nPositive maintain really film include. Work available first report industry break crime.",
+        "bio": "Happy culture join family hard. Organization interesting check right brother."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}

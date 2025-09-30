@@ -1,0 +1,25 @@
+{
+    "name": "John Aguirre",
+    "age": 102,
+    "address": {
+        "street": "Williams Springs",
+        "city": "Port Lorihaven",
+        "state": "New Mexico",
+        "zip": "54716"
+    },
+    "contact": {
+        "phone": "(208)757-2991x5274",
+        "servicePhone": "800830615"
+    },
+    "birthday": "1923-21-12",
+    "ip": "49.28.255.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer season leg its change. Glass ever least buy affect interest. Buy including ready rate also agent party.",
+        "bio": "Majority necessary somebody center year. Check church know simply loss serious economy sit. Into change bit watch affect stop policy."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
