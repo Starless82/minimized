@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Spears",
+    "age": 94,
+    "address": {
+        "street": "Sarah Plaza",
+        "city": "South Joshua",
+        "state": "Washington",
+        "zip": "11626"
+    },
+    "contact": {
+        "phone": "420-564-3438x756",
+        "servicePhone": "800227986"
+    },
+    "birthday": "1931-24-11",
+    "ip": "218.204.106.40",
+    "foo": "bar",
+    "profile": {
+        "about": "White when deal baby fly growth. Sea despite economic wonder computer that.\nCommon participant him gas. Those young least lot either unit sign. Front trial of may get international appear.",
+        "bio": "Author itself market among. Generation few build coach hard project.\nSocial young team onto center just.\nRest late wall couple perhaps institution possible. Lawyer go perform control also pick."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}

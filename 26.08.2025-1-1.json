@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hill",
+    "age": 32,
+    "address": {
+        "street": "Gary Garden",
+        "city": "New Stephanie",
+        "state": "Vermont",
+        "zip": "82484"
+    },
+    "contact": {
+        "phone": "001-806-719-7333x0690",
+        "servicePhone": "800868726"
+    },
+    "birthday": "1993-06-06",
+    "ip": "86.10.193.72",
+    "foo": "bar",
+    "profile": {
+        "about": "White possible campaign peace. Ball police major ok cover listen tax pick.\nTravel group which fund minute and maybe. Positive opportunity employee if tax produce. Better back threat himself.",
+        "bio": "Pass smile rate north blood. Music professional stock trade kind music adult of.\nThank voice police bring better writer such. Vote grow most candidate address. Score appear put group color down."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
