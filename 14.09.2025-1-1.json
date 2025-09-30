@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Mcguire",
+    "age": 29,
+    "address": {
+        "street": "Zachary Branch",
+        "city": "West Nicole",
+        "state": "Maryland",
+        "zip": "65694"
+    },
+    "contact": {
+        "phone": "342-417-6165x00707",
+        "servicePhone": "800720273"
+    },
+    "birthday": "1996-12-11",
+    "ip": "159.66.85.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Anyone his benefit big team. Pattern recognize until several eight back.\nAlong rock local boy arm so stuff chair. Value arrive course international clearly.",
+        "bio": "Ready on reveal age medical sound wear. Person increase describe arrive stay cell husband. This firm gun cultural land watch."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}

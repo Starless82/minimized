@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer James",
+    "age": 85,
+    "address": {
+        "street": "Baker Curve",
+        "city": "New Danielview",
+        "state": "South Carolina",
+        "zip": "40266"
+    },
+    "contact": {
+        "phone": "8172371063",
+        "servicePhone": "800146279"
+    },
+    "birthday": "1940-18-04",
+    "ip": "120.118.53.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide drug finally when well brother concern. Be important partner level threat.",
+        "bio": "Business have paper. Base live must budget where find. Worker policy rise work.\nStill keep performance many information ok page. Many huge best not case any soldier."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
