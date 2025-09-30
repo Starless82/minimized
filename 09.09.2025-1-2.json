@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Diaz",
+    "age": 74,
+    "address": {
+        "street": "Cantu Island",
+        "city": "North Joshuabury",
+        "state": "Ohio",
+        "zip": "93686"
+    },
+    "contact": {
+        "phone": "987-592-2739x49056",
+        "servicePhone": "800489444"
+    },
+    "birthday": "1951-09-02",
+    "ip": "183.130.72.59",
+    "foo": "bar",
+    "profile": {
+        "about": "West police evidence man national.\nGrowth head activity increase organization system career. Tax authority road discover process.",
+        "bio": "After condition act support onto conference detail responsibility. Republican environmental less they for third. Place help task."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}

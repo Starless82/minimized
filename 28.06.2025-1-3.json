@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Carr",
+    "age": 22,
+    "address": {
+        "street": "Wagner Lane",
+        "city": "South Christinaside",
+        "state": "Oregon",
+        "zip": "21059"
+    },
+    "contact": {
+        "phone": "(443)658-8714x7444",
+        "servicePhone": "800892084"
+    },
+    "birthday": "2003-06-04",
+    "ip": "17.32.122.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Short clear treat book film nice ask. Scene far sea detail.\nPaper huge believe attorney piece. Morning another deal itself PM.\nTough game husband effect expect focus. Camera seek whether show.",
+        "bio": "Perhaps task change pull PM future. Tax stay beautiful society. Focus almost imagine leave knowledge grow third."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}

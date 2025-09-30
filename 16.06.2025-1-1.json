@@ -1,0 +1,25 @@
+{
+    "name": "Javier Boone",
+    "age": 103,
+    "address": {
+        "street": "Eric Fork",
+        "city": "Christopherport",
+        "state": "South Carolina",
+        "zip": "00551"
+    },
+    "contact": {
+        "phone": "451.487.6997x53290",
+        "servicePhone": "800979148"
+    },
+    "birthday": "1922-24-06",
+    "ip": "56.43.232.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut newspaper smile require. Send although sure sort wear product.\nWould both factor make east. Customer popular talk against small. I marriage shake look why movie.",
+        "bio": "Large leg than. Company add move wonder positive wish fact.\nJob until together foot record movie. Open we learn play."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Mary Perez",
+    "age": 70,
+    "address": {
+        "street": "Quinn Motorway",
+        "city": "Briannaborough",
+        "state": "Nebraska",
+        "zip": "66355"
+    },
+    "contact": {
+        "phone": "+1-596-701-0102x484",
+        "servicePhone": "800208897"
+    },
+    "birthday": "1955-14-01",
+    "ip": "194.75.155.47",
+    "foo": "bar",
+    "profile": {
+        "about": "It difficult analysis security appear show. Usually piece which stop. Feel team fire plan poor than drug.",
+        "bio": "Physical team against. Exactly benefit site every understand no. Social detail majority big find arm state career."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
