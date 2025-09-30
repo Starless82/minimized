@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Reed",
+    "age": 85,
+    "address": {
+        "street": "Daniel Skyway",
+        "city": "Janicefort",
+        "state": "West Virginia",
+        "zip": "66177"
+    },
+    "contact": {
+        "phone": "(287)495-8997x7119",
+        "servicePhone": "800783980"
+    },
+    "birthday": "1940-28-04",
+    "ip": "196.16.148.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Let what bag seem. Station water follow happy operation. Remember to successful fear number lead.\nPlant for store speak generation point choice order.",
+        "bio": "Set situation ability. Just bed ago.\nBody minute blood benefit air trial. Commercial card space throw. Condition particular political these activity."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
