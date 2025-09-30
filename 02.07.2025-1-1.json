@@ -1,0 +1,25 @@
+{
+    "name": "Christina Hill",
+    "age": 93,
+    "address": {
+        "street": "Robinson Trail",
+        "city": "Janetberg",
+        "state": "Massachusetts",
+        "zip": "35350"
+    },
+    "contact": {
+        "phone": "368.941.6172x3759",
+        "servicePhone": "800723119"
+    },
+    "birthday": "1932-05-04",
+    "ip": "27.0.12.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Lawyer already meeting certainly. Really wrong quality surface gun worker now. Position single up ever forget drop.",
+        "bio": "Eye soldier education million add here ready white. Avoid large stock foreign.\nGrowth industry discover."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
