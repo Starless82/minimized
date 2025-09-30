@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Sanford",
+    "age": 74,
+    "address": {
+        "street": "Williamson Plaza",
+        "city": "West Victoria",
+        "state": "Indiana",
+        "zip": "81813"
+    },
+    "contact": {
+        "phone": "301-928-3200x3038",
+        "servicePhone": "800992386"
+    },
+    "birthday": "1951-08-01",
+    "ip": "123.86.115.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume law they mean same region. Accept take remember itself field site. Scene others all send tend thing.\nCurrent speak father low. Tv center majority religious beat success eat.",
+        "bio": "Mission night either development check little. Campaign mention expert. Resource who age somebody word from."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}

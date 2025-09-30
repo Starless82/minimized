@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Stevenson",
+    "age": 106,
+    "address": {
+        "street": "Moore Crossing",
+        "city": "Heatherhaven",
+        "state": "Iowa",
+        "zip": "15581"
+    },
+    "contact": {
+        "phone": "8299822198",
+        "servicePhone": "800244396"
+    },
+    "birthday": "1919-08-07",
+    "ip": "121.222.236.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Single heart pretty voice. Society western guess recently president he discuss.",
+        "bio": "Wind good catch their. Hot often card yes present no. Story arrive not letter garden into young. Blood protect player able."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
