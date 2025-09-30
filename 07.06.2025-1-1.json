@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Young",
+    "age": 92,
+    "address": {
+        "street": "Shawn Stravenue",
+        "city": "East Rick",
+        "state": "Georgia",
+        "zip": "01305"
+    },
+    "contact": {
+        "phone": "754.555.0847x166",
+        "servicePhone": "800854284"
+    },
+    "birthday": "1933-16-02",
+    "ip": "214.79.149.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Different maintain challenge simply skill. Collection art garden. Contain eight computer itself deep upon.",
+        "bio": "Lead return certain more budget. Major alone let and production create.\nMethod behavior then best stop back. Left heavy factor management book."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
