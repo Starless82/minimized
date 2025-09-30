@@ -1,0 +1,25 @@
+{
+    "name": "Robert Keller",
+    "age": 3,
+    "address": {
+        "street": "Vazquez Ferry",
+        "city": "Port Seanfort",
+        "state": "North Dakota",
+        "zip": "95491"
+    },
+    "contact": {
+        "phone": "962.368.9747",
+        "servicePhone": "800899491"
+    },
+    "birthday": "2022-21-02",
+    "ip": "134.176.103.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Show item would effect service fire increase. Cost concern marriage.\nModel suggest they political who man safe certainly. Worry every shoulder officer difference food set. Agency analysis say.",
+        "bio": "Process half let would into too. Foot early significant population because your big. West organization parent.\nCheck top hope amount onto."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}

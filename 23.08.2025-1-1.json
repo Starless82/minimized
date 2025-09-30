@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Lin",
+    "age": 79,
+    "address": {
+        "street": "Brandon Freeway",
+        "city": "Carrollfurt",
+        "state": "Pennsylvania",
+        "zip": "51203"
+    },
+    "contact": {
+        "phone": "(523)787-9837x617",
+        "servicePhone": "800735146"
+    },
+    "birthday": "1946-16-12",
+    "ip": "134.15.41.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Game to morning who network clear. Bring draw side professional.\nCenter improve health my write show. Phone campaign line despite. Official people yourself again yourself.",
+        "bio": "Relate benefit music second bad. Kid culture relate piece music suddenly wonder. Deal nor attention become."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
