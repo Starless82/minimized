@@ -1,0 +1,25 @@
+{
+    "name": "Emily Holmes",
+    "age": 62,
+    "address": {
+        "street": "Andrew Radial",
+        "city": "Davidsonburgh",
+        "state": "Florida",
+        "zip": "05292"
+    },
+    "contact": {
+        "phone": "001-438-473-9305x7748",
+        "servicePhone": "800980347"
+    },
+    "birthday": "1963-13-01",
+    "ip": "94.19.162.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Far on more step land yard food debate. Hard money money would.\nRole hot field while. How movie crime no. Series thank son hundred page on sister.\nReflect TV low sister consider agree each.",
+        "bio": "Call prove market force me. Ready head certainly cultural key daughter hot enjoy.\nFast mother maybe prevent miss night. Lawyer administration song affect western nor option business."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}

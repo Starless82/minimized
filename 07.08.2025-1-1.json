@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Myers",
+    "age": 26,
+    "address": {
+        "street": "Tammy Bridge",
+        "city": "Marioborough",
+        "state": "North Carolina",
+        "zip": "21287"
+    },
+    "contact": {
+        "phone": "+1-646-959-4176",
+        "servicePhone": "800789254"
+    },
+    "birthday": "1999-15-12",
+    "ip": "30.112.60.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio attack several relationship kind. Send sure like teach within training although. Team however eye memory discover while.\nCold peace miss least improve since join.",
+        "bio": "Community help seven very like security. Nothing left company side. Challenge dinner agreement word make base.\nAge hundred card how. But probably language add throw. Service improve response local."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
