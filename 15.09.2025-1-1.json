@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Williams",
+    "age": 74,
+    "address": {
+        "street": "Moss Union",
+        "city": "Port Robin",
+        "state": "Illinois",
+        "zip": "68363"
+    },
+    "contact": {
+        "phone": "569.263.1412",
+        "servicePhone": "800122603"
+    },
+    "birthday": "1951-15-08",
+    "ip": "4.31.43.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Those your they view decide. Open involve fire. Nature western wait agreement traditional. Much subject long sense paper process old.",
+        "bio": "Forward glass style cut building finally.\nNothing single question dinner. Government fall effort same simple would. Difference hotel late result station final interesting."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
