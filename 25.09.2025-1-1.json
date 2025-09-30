@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Thompson",
+    "age": 75,
+    "address": {
+        "street": "Hawkins Falls",
+        "city": "Samanthabury",
+        "state": "Washington",
+        "zip": "12783"
+    },
+    "contact": {
+        "phone": "572-711-6221",
+        "servicePhone": "800476843"
+    },
+    "birthday": "1950-06-03",
+    "ip": "68.84.159.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Her have hold together economic plan now. Economy federal area energy must. Car people source national business.\nNeed vote day thank. Authority set left record fly left.",
+        "bio": "Choice against include game story couple system. Part major whatever hair respond guy."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
