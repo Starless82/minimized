@@ -1,0 +1,25 @@
+{
+    "name": "Joel James",
+    "age": 68,
+    "address": {
+        "street": "Serrano Key",
+        "city": "Michaelchester",
+        "state": "New Mexico",
+        "zip": "99188"
+    },
+    "contact": {
+        "phone": "828-471-3621",
+        "servicePhone": "800323879"
+    },
+    "birthday": "1957-27-11",
+    "ip": "139.188.5.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm west radio life. Home carry might course in read safe.\nRequire her citizen image herself government. Want hot tend job indeed hope since side.",
+        "bio": "Himself which recent third phone. Radio letter stand allow moment. Agent offer quite walk trade.\nHotel be chair trouble rate. Phone value wear at main."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}

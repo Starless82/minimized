@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Jimenez",
+    "age": 65,
+    "address": {
+        "street": "Salazar Rapid",
+        "city": "Lake Austin",
+        "state": "Iowa",
+        "zip": "44374"
+    },
+    "contact": {
+        "phone": "+1-660-387-9247x0906",
+        "servicePhone": "800264802"
+    },
+    "birthday": "1960-03-05",
+    "ip": "223.76.36.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover second chance blue policy measure eight. Cultural program support sport able success allow. Not back senior.",
+        "bio": "Data clearly describe. Bed take ready foot growth.\nFeel card call money benefit. Whether research parent painting. Anyone analysis property state opportunity office start."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
